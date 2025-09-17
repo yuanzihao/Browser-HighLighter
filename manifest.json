@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "Highlighter",
+  "version": "3.0",
+  "description": "After entering the mode, the selected content will be automatically highlighted or unhighlighted, with an icon indicating the current mode.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+        "matches": ["<all_urls>"],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "options_page": "options.html",
+  "commands": {
+    "toggle-highlight-mode": {
+      "suggested_key": {
+        "default": "Alt+1"
+      },
+      "description": "Toggle Highlight Mode"
+    },
+    "clear-all-highlights": {
+      "suggested_key": {
+        "default": "Alt+2"
+      },
+      "description": "Clear all highlights"
+    },
+    "save-highlights": {
+      "suggested_key": {
+        "default": "Alt+3"
+      },
+      "description": "Save highlights to *.txt"
+    }
+  }
+}
