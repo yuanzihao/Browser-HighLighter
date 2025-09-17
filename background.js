@@ -1,8 +1,26 @@
-chrome.runtime.onInstalled.addListener(() => {
+function initializeExtension() {
   chrome.storage.sync.set({ highlightColor: '#ffff00' });
   chrome.storage.session.set({ activeMode: 'none' });
   updateIcon('none');
+}
+
+chrome.runtime.onInstalled.addListener(() => {
+  initializeExtension();
 });
+
+chrome.runtime.onStartup.addListener(() => {
+  initializeExtension();
+});
+
+initializeExtension();
+
+chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
+  if (changeInfo.status === 'complete' && tab.active) {
+    chrome.storage.session.set({ activeMode: 'none' });
+    updateIcon('none');
+  }
+});
+
 
 chrome.commands.onCommand.addListener(async (command) => {
   if (command === "save-highlights") {
