@@ -17,12 +17,12 @@
 
 进入页面后使用快捷键进行启用，选中文本后即可获得高亮效果，如[高亮图](#highlight)所示
 <a id="highlight"></a>
-![高亮图](pics\highlight.png)
+![高亮图](pics/highlight.png)
 
 ### 取消高亮
 在页面上，光标移动过去的时候，会有个小的取消高亮的弹窗，点击undo即可取消高亮，如[取消图](#undo)所示
 <a id="undo"></a>
-![取消图](pics\undo.png)
+![取消图](pics/undo.png)
 
 ### 清空全部高亮
 > 默认快捷键为Alt+2

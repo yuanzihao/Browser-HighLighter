@@ -1,7 +1,7 @@
 # Browser-HighLighter
 Install this plugin in the browser to highlight and take notes on the page, and save the highlighted content conveniently.
 
-[中文](README.zh-CN.md) | English
+[中文](README_CN.md) | English
 
 ## Installation
 Clone the repository locally, enable the developer mode for browser extensions, select "Load unpacked extension," and load the entire directory of the file to complete the installation.
@@ -18,13 +18,13 @@ After the initial load, you can pin the extension in the toolbar via the extensi
 After entering the page, use the shortcut to enable highlighting. Selected text will then be highlighted, as shown in the [highlight](#highlight)
 
 <a id="highlight"></a>
-![highlight](pics\highlight.png)
+![highlight](pics/highlight.png)
 
 ### Removing Highlights
 On the page, when the cursor hovers over a highlighted area, a small pop-up will appear to remove the highlight. Click "Undo" to remove the highlight, as shown in the [undo](#undo)
 
 <a id="undo"></a>
-![undo](pics\undo.png)
+![undo](pics/undo.png)
 
 ### Clearing All Highlights
 > Default shortcut: Alt+2
